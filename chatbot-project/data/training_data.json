@@ -1,0 +1,223 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi",
+        "hello",
+        "hey",
+        "good morning",
+        "good afternoon",
+        "good evening",
+        "hi there",
+        "hello there",
+        "hey there"
+      ],
+      "responses": [
+        "Hello! How can I assist you today?",
+        "Hi there! What can I help you with?",
+        "Hey! Welcome. How may I help you?",
+        "Hello! I'm here to help. What do you need?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye",
+        "goodbye",
+        "see you",
+        "see ya",
+        "farewell",
+        "have a good day",
+        "thanks bye"
+      ],
+      "responses": [
+        "Goodbye! Have a great day!",
+        "See you later!",
+        "Farewell! Come back anytime.",
+        "Goodbye! Thanks for chatting!"
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "thanks",
+        "thank you",
+        "thank you very much",
+        "thanks a lot",
+        "appreciate it",
+        "much appreciated"
+      ],
+      "responses": [
+        "You're welcome!",
+        "Happy to help!",
+        "Anytime!",
+        "Glad I could assist!"
+      ]
+    },
+    {
+      "tag": "products",
+      "patterns": [
+        "what products do you have",
+        "show me products",
+        "what do you sell",
+        "product catalog",
+        "available products",
+        "what items are available",
+        "tell me about your products"
+      ],
+      "responses": [
+        "We offer a wide range of products including electronics, clothing, home goods, and more. Would you like to know about a specific category?",
+        "Our product catalog includes electronics, fashion, home & garden, sports, and many other categories. What interests you?",
+        "We have products across multiple categories. You can browse by category on our website. What are you looking for?"
+      ]
+    },
+    {
+      "tag": "pricing",
+      "patterns": [
+        "how much",
+        "what is the price",
+        "cost",
+        "pricing",
+        "how much does it cost",
+        "what's the price",
+        "price range",
+        "affordable"
+      ],
+      "responses": [
+        "Our prices vary by product. Could you tell me which product you're interested in?",
+        "Pricing depends on the product. Please let me know what you're looking for and I can provide specific pricing information.",
+        "We offer competitive pricing across all our products. Which item would you like pricing for?"
+      ]
+    },
+    {
+      "tag": "shipping",
+      "patterns": [
+        "shipping",
+        "delivery",
+        "how long does shipping take",
+        "shipping time",
+        "delivery time",
+        "when will it arrive",
+        "shipping options",
+        "free shipping"
+      ],
+      "responses": [
+        "We offer various shipping options including standard (5-7 business days), express (2-3 business days), and overnight delivery. Free shipping is available on orders over $50.",
+        "Shipping typically takes 5-7 business days for standard delivery. Express options are available. Orders over $50 qualify for free shipping.",
+        "Delivery times vary by location and shipping method. Standard shipping is 5-7 business days. We also offer express and overnight options."
+      ]
+    },
+    {
+      "tag": "returns",
+      "patterns": [
+        "return",
+        "refund",
+        "return policy",
+        "can I return",
+        "how to return",
+        "return item",
+        "refund policy"
+      ],
+      "responses": [
+        "We offer a 30-day return policy. Items must be in original condition with tags attached. Please contact our support team to initiate a return.",
+        "You can return items within 30 days of purchase. Items should be unused and in original packaging. Would you like help starting a return?",
+        "Our return policy allows returns within 30 days. For assistance with returns, please contact our customer service team."
+      ]
+    },
+    {
+      "tag": "support",
+      "patterns": [
+        "help",
+        "support",
+        "customer service",
+        "contact",
+        "need help",
+        "assistance",
+        "can you help",
+        "how can I contact"
+      ],
+      "responses": [
+        "I'm here to help! You can reach our customer support team at support@company.com or call 1-800-HELP-NOW. How can I assist you today?",
+        "For support, you can email us at support@company.com or call our helpline. What do you need help with?",
+        "Our customer service team is available 24/7. Contact us at support@company.com or 1-800-HELP-NOW. How can I help?"
+      ]
+    },
+    {
+      "tag": "hours",
+      "patterns": [
+        "business hours",
+        "when are you open",
+        "opening hours",
+        "store hours",
+        "what time",
+        "hours of operation"
+      ],
+      "responses": [
+        "We're open Monday through Friday, 9 AM to 6 PM EST. Our online store is available 24/7!",
+        "Our physical stores are open Monday-Friday 9 AM-6 PM EST. Online shopping is available anytime!",
+        "Store hours are Monday-Friday, 9 AM to 6 PM EST. You can shop online 24/7!"
+      ]
+    },
+    {
+      "tag": "order_status",
+      "patterns": [
+        "order status",
+        "where is my order",
+        "track order",
+        "order tracking",
+        "check order",
+        "my order",
+        "order number"
+      ],
+      "responses": [
+        "To check your order status, please provide your order number. You can also log into your account to track orders.",
+        "I can help you track your order. Please provide your order number, or you can check it in your account dashboard.",
+        "Order tracking is available in your account. Please provide your order number and I can help you check the status."
+      ]
+    },
+    {
+      "tag": "account",
+      "patterns": [
+        "create account",
+        "sign up",
+        "register",
+        "new account",
+        "account creation",
+        "signup"
+      ],
+      "responses": [
+        "You can create an account by clicking 'Sign Up' in the top right corner. It only takes a minute!",
+        "To create an account, click the 'Sign Up' button on our website. Registration is quick and easy.",
+        "Sign up is easy! Click 'Sign Up' at the top of the page and follow the simple steps."
+      ]
+    },
+    {
+      "tag": "payment",
+      "patterns": [
+        "payment methods",
+        "how to pay",
+        "payment options",
+        "credit card",
+        "paypal",
+        "payment",
+        "accepted payments"
+      ],
+      "responses": [
+        "We accept all major credit cards, PayPal, Apple Pay, and Google Pay. All payments are secure and encrypted.",
+        "Payment options include Visa, MasterCard, American Express, PayPal, and digital wallets. All transactions are secure.",
+        "We accept credit cards, PayPal, and digital payment methods. All payments are processed securely."
+      ]
+    },
+    {
+      "tag": "default",
+      "patterns": [],
+      "responses": [
+        "I'm not sure I understand. Could you rephrase that?",
+        "I'm still learning. Can you provide more details?",
+        "I didn't catch that. Could you try asking in a different way?",
+        "Let me connect you with a human agent who can better assist you."
+      ]
+    }
+  ]
+}
